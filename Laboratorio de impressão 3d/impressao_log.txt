@@ -1,0 +1,110 @@
+[20:34:29] ============================================================
+[20:34:29] Inicio da simulação!
+[20:34:29] ============================================================
+[20:34:29] Servidor central inicializado com 30 trabalhos.
+[20:34:29] Fila local inicializada com 5 trabalhos.
+[20:34:29] Servidor central ativado e aguardando chamados...
+[20:34:29] Estudante-1: Entrou no laboratório.
+[20:34:29] Estudante-1: Iniciou a impressão de Projeto_10_prof (Professor)
+[20:34:29] Estudante-2: Entrou no laboratório.
+[20:34:29] Estudante-2: Iniciou a impressão de Projeto_14_prof (Professor)
+[20:34:29] Estudante-3: Entrou no laboratório.
+[20:34:29] Estudante-3: Iniciou a impressão de Projeto_28_prof (Professor)
+[20:34:30] Estudante-4: Entrou no laboratório.
+[20:34:30] Estudante-4: Iniciou a impressão de Projeto_12_prof (Professor)
+[20:34:30] Estudante-5: Entrou no laboratório.
+[20:34:30] Estudante-5: Iniciou a impressão de Projeto_30_prof (Professor)
+[20:34:30] Estudante-2: Finalizou a impressão de Projeto_14_prof
+[20:34:30] Estudante-2: Viu a fila vazia! Acionando o servidor central...
+[20:34:30] Estudante-2: Viu a fila vazia! Acionando o servidor central...
+[20:34:30] Servidor central: Fila reabastecida com 5 arquivos. (Restam 20 no servidor)
+[20:34:30] Estudante-2: Iniciou a impressão de Projeto_29_prof (Professor)
+[20:34:30] Servidor central: Fila reabastecida com 1 arquivos. (Restam 19 no servidor)
+[20:34:30] Estudante-5: Finalizou a impressão de Projeto_30_prof
+[20:34:30] Estudante-5: Iniciou a impressão de Projeto_27_prof (Professor)
+[20:34:30] Estudante-1: Finalizou a impressão de Projeto_10_prof
+[20:34:30] Estudante-1: Iniciou a impressão de Projeto_25_prof (Professor)
+[20:34:30] Estudante-4: Finalizou a impressão de Projeto_12_prof
+[20:34:30] Estudante-4: Iniciou a impressão de Projeto_22_prof (Professor)
+[20:34:30] Estudante-3: Finalizou a impressão de Projeto_28_prof
+[20:34:30] Estudante-3: Iniciou a impressão de Projeto_13_prof (Professor)
+[20:34:30] Estudante-1: Finalizou a impressão de Projeto_25_prof
+[20:34:30] Estudante-1: Iniciou a impressão de Projeto_24_prof (Professor)
+[20:34:30] Estudante-4: Finalizou a impressão de Projeto_22_prof
+[20:34:30] Estudante-4: Viu a fila vazia! Acionando o servidor central...
+[20:34:30] Estudante-4: Viu a fila vazia! Acionando o servidor central...
+[20:34:30] Servidor central: Fila reabastecida com 5 arquivos. (Restam 14 no servidor)
+[20:34:30] Estudante-4: Iniciou a impressão de Projeto_23_prof (Professor)
+[20:34:30] Servidor central: Fila reabastecida com 1 arquivos. (Restam 13 no servidor)
+[20:34:30] Estudante-5: Finalizou a impressão de Projeto_27_prof
+[20:34:30] Estudante-5: Iniciou a impressão de Projeto_6_pos_ (Pos Graduacao)
+[20:34:30] Estudante-2: Finalizou a impressão de Projeto_29_prof
+[20:34:30] Estudante-2: Iniciou a impressão de Projeto_2_pos_ (Pos Graduacao)
+[20:34:30] Estudante-1: Finalizou a impressão de Projeto_24_prof
+[20:34:30] Estudante-3: Finalizou a impressão de Projeto_13_prof
+[20:34:30] Estudante-4: Finalizou a impressão de Projeto_23_prof
+[20:34:30] Estudante-5: Finalizou a impressão de Projeto_6_pos_
+[20:34:30] Estudante-3: Iniciou a impressão de Projeto_15_pos_ (Pos Graduacao)
+[20:34:30] Estudante-1: Iniciou a impressão de Projeto_20_pos_ (Pos Graduacao)
+[20:34:30] Estudante-4: Iniciou a impressão de Projeto_4_pos_ (Pos Graduacao)
+[20:34:30] Estudante-5: Viu a fila vazia! Acionando o servidor central...
+[20:34:30] Estudante-5: Viu a fila vazia! Acionando o servidor central...
+[20:34:30] Servidor central: Fila reabastecida com 5 arquivos. (Restam 8 no servidor)
+[20:34:30] Estudante-5: Iniciou a impressão de Projeto_9_pos_ (Pos Graduacao)
+[20:34:30] Servidor central: Fila reabastecida com 1 arquivos. (Restam 7 no servidor)
+[20:34:30] Estudante-2: Finalizou a impressão de Projeto_2_pos_
+[20:34:30] Estudante-2: Iniciou a impressão de Projeto_18_pos_ (Pos Graduacao)
+[20:34:30] Estudante-4: Finalizou a impressão de Projeto_4_pos_
+[20:34:30] Estudante-4: Iniciou a impressão de Projeto_11_grad (Graduacao)
+[20:34:30] Estudante-1: Finalizou a impressão de Projeto_20_pos_
+[20:34:30] Estudante-1: Iniciou a impressão de Projeto_1_grad (Graduacao)
+[20:34:30] Estudante-3: Finalizou a impressão de Projeto_15_pos_
+[20:34:30] Estudante-3: Iniciou a impressão de Projeto_19_grad (Graduacao)
+[20:34:30] Estudante-2: Finalizou a impressão de Projeto_18_pos_
+[20:34:30] Estudante-2: Iniciou a impressão de Projeto_3_grad (Graduacao)
+[20:34:30] Estudante-1: Finalizou a impressão de Projeto_1_grad
+[20:34:30] Estudante-5: Finalizou a impressão de Projeto_9_pos_
+[20:34:30] Estudante-1: Viu a fila vazia! Acionando o servidor central...
+[20:34:30] Estudante-5: Viu a fila vazia! Acionando o servidor central...
+[20:34:30] Estudante-1: Viu a fila vazia! Acionando o servidor central...
+[20:34:30] Servidor central: Fila reabastecida com 5 arquivos. (Restam 2 no servidor)
+[20:34:30] Estudante-5: Iniciou a impressão de Projeto_5_grad (Graduacao)
+[20:34:30] Estudante-1: Iniciou a impressão de Projeto_26_grad (Graduacao)
+[20:34:30] Servidor central: Fila reabastecida com 2 arquivos. (Restam 0 no servidor)
+[20:34:31] Servidor central: Todos os trabalhos foram processados. Encerrando.
+[20:34:31] Estudante-4: Finalizou a impressão de Projeto_11_grad
+[20:34:31] Estudante-4: Iniciou a impressão de Projeto_16_grad (Graduacao)
+[20:34:31] Estudante-2: Finalizou a impressão de Projeto_3_grad
+[20:34:31] Estudante-3: Finalizou a impressão de Projeto_19_grad
+[20:34:31] Estudante-2: Iniciou a impressão de Projeto_8_grad (Graduacao)
+[20:34:31] Estudante-3: Iniciou a impressão de Projeto_17_grad (Graduacao)
+[20:34:31] Estudante-1: Finalizou a impressão de Projeto_26_grad
+[20:34:31] Estudante-1: Iniciou a impressão de Projeto_7_grad (Graduacao)
+[20:34:31] Estudante-5: Finalizou a impressão de Projeto_5_grad
+[20:34:31] Estudante-5: Iniciou a impressão de Projeto_21_grad (Graduacao)
+[20:34:31] Estudante-1: Finalizou a impressão de Projeto_7_grad
+[20:34:31] Estudante-1: Saiu do laboratório (Trabalhos encerrados).
+[20:34:31] Estudante-4: Finalizou a impressão de Projeto_16_grad
+[20:34:31] Estudante-4: Saiu do laboratório (Trabalhos encerrados).
+[20:34:31] Estudante-3: Finalizou a impressão de Projeto_17_grad
+[20:34:31] Estudante-3: Saiu do laboratório (Trabalhos encerrados).
+[20:34:31] Estudante-5: Finalizou a impressão de Projeto_21_grad
+[20:34:31] Estudante-5: Saiu do laboratório (Trabalhos encerrados).
+[20:34:31] Estudante-2: Finalizou a impressão de Projeto_8_grad
+[20:34:31] Estudante-2: Saiu do laboratório (Trabalhos encerrados).
+[20:34:31] 
+[20:34:31] ============================================================
+[20:34:31] Relatorio final!
+[20:34:31] ============================================================
+[20:34:31] Total de impressões realizadas: 30
+[20:34:31] Quantidade de reabastecimentos realizados: 8
+[20:34:31] 
+[20:34:31] Impressões por cada estudante:
+[20:34:31]   Estudante-1: 7 arquivos impressos
+[20:34:31]   Estudante-2: 6 arquivos impressos
+[20:34:31]   Estudante-3: 5 arquivos impressos
+[20:34:31]   Estudante-4: 6 arquivos impressos
+[20:34:31]   Estudante-5: 6 arquivos impressos
+[20:34:31] 
+[20:34:31] Estudante mais produtivo: Estudante-1 (7 impressões)
+[20:34:31] ============================================================
